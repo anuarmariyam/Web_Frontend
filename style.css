@@ -1,0 +1,181 @@
+/* ================= GENERAL ================= */
+* { box-sizing: border-box; }
+body { 
+    margin: 0; 
+    font-family: Arial, sans-serif; 
+    background: #f7f8fa; 
+    color: #222; 
+}
+.site { 
+    min-height: 100vh; 
+    display: flex; 
+    flex-direction: column; 
+}
+
+/* ================= Task 0: Navigation Bar ================= */
+.site-header { 
+    background: #111; 
+    color: #fff; 
+    padding: 12px 20px; 
+}
+.header-inner { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    display: flex; 
+    justify-content: space-between; /*горизонтальное*/
+    align-items: center; /*вертикальное выравнивание*/
+}
+.logo { 
+    font-weight: 700; 
+    color: #00d0ff; 
+}
+.main-nav ul { 
+    list-style: none; 
+    margin: 0; 
+    padding: 0; 
+    display: flex; 
+    gap: 18px; /*отступы*/
+}
+.main-nav a { 
+    color: #fff; 
+    font-weight: 600; 
+    text-decoration: none; 
+}
+.main-nav a:hover { 
+    text-decoration: underline; 
+}
+
+/* site main grows to push footer down */
+.site-main { flex: 1; }
+
+/* ================= Task 1: Card Row (Flexbox) ================= */
+.cards-section { max-width: 1200px; margin: 18px auto; padding: 0 16px; }
+.cards-section h2 { text-align: center; margin-bottom: 12px; }
+.card-container { 
+    display: flex; /*выстравиваются в ряд*/
+    gap: 20px; 
+    justify-content: center; 
+    align-items: stretch; /*одна высота карточек*/
+}
+.card { 
+    background: #fff; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+    width: 300px; display: flex; 
+    flex-direction: column; 
+    overflow: hidden; 
+}
+.card img { 
+    width: 100%; 
+    height: 180px; 
+    object-fit: cover; 
+    display: block; 
+}
+.card h3 { margin: 12px; }
+.card p { margin: 0 12px 12px; color: #444; flex-grow: 1; } /*flex-grow текст занимает доступное пространство*/
+.btn { 
+    display: inline-block; 
+    margin: 12px; 
+    padding: 8px 12px; 
+    background: #007bff; 
+    color: #fff; 
+    border-radius: 6px; 
+    text-decoration: none; 
+    text-align: center; 
+}
+.card:hover { 
+    transform: translateY(-6px); 
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12); 
+    transition: transform .2s, box-shadow .2s; 
+}
+
+/* ================= Task 2: Grid Layout with Areas ================= */
+.grid-layout { 
+    max-width: 1200px; 
+    margin: 20px auto; 
+    padding: 0 16px; 
+    display: grid; /*родительский контейнер*/
+    grid-template-areas: "grid-header grid-header" "grid-sidebar grid-main"; 
+    grid-template-columns: 1fr 3fr; 
+    gap: 12px; 
+}
+.grid-header { 
+    grid-area: grid-header; 
+    background: linear-gradient(90deg,#e8f7ff,#dff3ff); 
+    padding: 18px; 
+    border-radius: 8px; 
+}
+.grid-sidebar { 
+    grid-area: grid-sidebar; 
+    background: #fff; 
+    padding: 16px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04); 
+}
+.grid-main { 
+    grid-area: grid-main; 
+    background: #fff; 
+    padding: 16px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04); 
+}
+
+/* ================= Task 3: Image Gallery (Grid) ================= */
+.gallery-section { max-width: 1200px; margin: 20px auto; padding: 0 16px; }
+.gallery-section h2 { text-align: center; margin-bottom: 12px; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.gallery-item { position: relative; overflow: hidden; border-radius: 8px; }
+.gallery-item img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+    display: block; 
+    transition: transform .3s; 
+}
+.gallery-item:hover img { transform: scale(1.08); }
+.gallery-caption { 
+    position: absolute; 
+    left: 0; 
+    right: 0; 
+    bottom: 0; 
+    padding: 8px; 
+    text-align: center; 
+    background: rgba(0,0,0,0.55); 
+    color: #fff; 
+    opacity: 0; 
+    transition: opacity .25s; 
+}
+.gallery-item:hover .gallery-caption { opacity: 1; }
+
+/* ================= Task 4: Portfolio Page (Grid + Flex) ================= */
+.portfolio-section { max-width: 1200px; margin: 20px auto; padding: 0 16px; }
+.portfolio-section h2 { text-align: center; margin-bottom: 12px; }
+.portfolio { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+.projects { display: flex; flex-direction: column; gap: 12px; }
+.project-card { 
+    background: #fff; 
+    padding: 16px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04); 
+    display: flex; 
+    flex-direction: column; 
+}
+.project-card h3 { margin: 0 0 8px 0; }
+.project-card p { margin: 0 0 12px 0; flex-grow: 1; }
+.project-card .btn { align-self: flex-start; }
+
+/* sidebar (about) */
+.portfolio-sidebar { 
+    background: linear-gradient(90deg,#f0fbff,#e9f7ff); 
+    padding: 16px; 
+    border-radius: 8px; 
+}
+
+/* ================= SITE FOOTER (always bottom) ================= */
+.site-footer { background: #111; color: #fff; padding: 14px 16px; margin-top: 24px; }
+.site-footer .footer-inner { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    text-align: center; 
+    font-size: 14px; 
+}

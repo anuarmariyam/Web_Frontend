@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TravelX — Explore the World</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+  <!-- site wrapper so footer stays at bottom -->
+  <div class="site">
+
+    <!-- ================= Task 0: Navigation Bar ================= -->
+    <header id="top" class="site-header">
+      <div class="header-inner">
+        <div class="logo">🌍 <strong>TravelX</strong></div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- main grows to push footer down -->
+    <main class="site-main">
+
+      <!-- ================= Task 1: Card Row (Flexbox) ================= -->
+      <section id="destinations" class="cards-section">
+        <h2>Popular Destinations</h2>
+        <div class="card-container">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=60" alt="Italy - Rome">
+            <h3>Italy</h3>
+            <p>From ancient Rome to Venice canals — savor delicious food and timeless art.</p>
+            <a class="btn" href="https://www.italia.it/en/lazio/rome" target="_blank">Read More</a>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?auto=format&fit=crop&w=800&q=60" alt="Japan - Tokyo">
+            <h3>Japan</h3>
+            <p>Tradition and modernity meet in Tokyo, Kyoto and around Mt. Fuji.</p>
+            <a class="btn" href="https://www.britannica.com/place/Mount-Fuji" target="_blank">Read More</a>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Iceland">
+            <h3>Iceland</h3>
+            <p>Ice, fire and northern lights — dramatic landscapes for adventure seekers.</p>
+            <a class="btn" href="https://www.visiticeland.com/" target="_blank">Read More</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= Task 2: Grid Layout with Areas (Grid) ================= -->
+      <section class="grid-layout" aria-label="site overview">
+        <div class="grid-header">
+          <h2>Welcome to TravelX</h2>
+          <p>Your guide to unforgettable journeys — curated tours, local tips and stunning photography.</p>
+        </div>
+
+        <aside class="grid-sidebar">
+          <h3>Top Picks</h3>
+          <ul>
+            <li>Paris — culture & romance</li>
+            <li>Bali — beaches & temples</li>
+            <li>New Zealand — nature & hikes</li>
+          </ul>
+        </aside>
+
+        <article id="grid-main" class="grid-main">
+          <h3>Travel Tips</h3>
+          <p>Pack light, plan important bookings in advance, and always carry digital and paper copies of documents. Respect local customs and try regional food — that's how travel becomes memorable.</p>
+        </article>
+      </section>
+
+      <!-- ================= Task 3: Image Gallery (Grid) ================= -->
+      <section id="gallery" class="gallery-section">
+        <h2>Travel Gallery</h2>
+        <div class="gallery">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=60" alt="Beach">
+            <div class="gallery-caption">Tropical Paradise</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1200&q=60" alt="Santorini">
+            <div class="gallery-caption">Santorini</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1200&q=60" alt="Desert">
+            <div class="gallery-caption">Desert Safari</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?auto=format&fit=crop&w=1200&q=60" alt="Mount Fuji">
+            <div class="gallery-caption">Mount Fuji</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1200&q=60" alt="Paris">
+            <div class="gallery-caption">Paris Stroll</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60" alt="Forest">
+            <div class="gallery-caption">Wild Forest</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=60" alt="Venice">
+            <div class="gallery-caption">Venice Canals</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=60" alt="Bali">
+            <div class="gallery-caption">Bali Beaches</div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=60" alt="Norway">
+            <div class="gallery-caption">Northern Fjords</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Task 4: Portfolio Page (Flex + Grid) ================= -->
+      <section id="portfolio" class="portfolio-section">
+        <h2>Portfolio & Projects</h2>
+        <div class="portfolio">
+          <div class="projects">
+            <article class="project-card">
+              <h3>Travel Blog</h3>
+              <p>A travel blog with stories and practical guides from 25 countries. It includes itineraries, packing lists and local tips.</p>
+              <a class="btn" href="https://www.myglobalviewpoint.com/travel-blogs/" target="_blank">View More</a>
+            </article>
+
+            <article class="project-card">
+              <h3>Photo Explorer</h3>
+              <p>A curated gallery of stunning destinations — a visual guide for photographers and travelers.</p>
+              <a class="btn" href="https://www.travelphoto.net/" target="_blank">View More</a>
+            </article>
+          </div>
+
+          <aside class="portfolio-sidebar">
+            <h3>About TravelX</h3>
+            <p>We create travel guides, photo stories and organized tours. Our mission is to help you travel better and wider.</p>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ================= SITE FOOTER (always bottom) ================= -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        © 2025 TravelX — explore the world with curated tours & guides.
+      </div>
+    </footer> 
+
+  </div> <!-- /.site -->
+</body>
+</html>
