@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>jQuery Assignment — Lab Vibes</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <h1>Lab Vibes — jQuery Assignment</h1>
+
+  <!-- Part1: Setup / Selectors & CSS -->
+  <section class="task">
+    <h2>Task 0 – Setup</h2>
+    <p id="setupStatus">Waiting for jQuery...</p>
+  </section>
+
+  <section class="task">
+    <h2>Task 1 – Selectors & CSS</h2>
+    <p id="byId">Genome Lab - Sample</p>
+    <p class="byClass">Bioinformatics Node</p>
+    <div class="boxList">
+      <div class="box">Sequence: ATG-CGT-001</div>
+      <div class="box">Sequence: ATG-AGC-002</div>
+    </div>
+    <button id="changeTextBtn" type="button">Update Lab theme</button>
+  </section>
+
+  <!-- Part2: Effects -->
+  <section class="task">
+    <h2>Task 2 – Visibility Methods</h2>
+    <p id="visPara">AI Genome Monitor — live readouts: ACGT patterns streaming...</p>
+    <button id="hideBtn" type="button">Hide</button>
+    <button id="showBtn" type="button">Show</button>
+    <button id="toggleBtn" type="button">Toggle</button>
+  </section>
+
+  <section class="task">
+    <h2>Task 3 – Fade Methods</h2>
+    <img id="fadeImg" src="https://static.tildacdn.com/tild6164-3161-4133-b230-313166613036/Genetics_30_01_2023_.jpeg" alt="AI genomics view" />
+    <div>
+      <button id="fadeInBtn" type="button">Fade In</button>
+      <button id="fadeOutBtn" type="button">Fade Out</button>
+      <button id="fadeToggleBtn" type="button">Fade Toggle</button>
+    </div>
+  </section>
+
+  <section class="task">
+    <h2>Task 4 – Slide Methods</h2>
+    <div>
+      <button id="slideDownBtn" type="button">Slide Down</button>
+      <button id="slideUpBtn" type="button">Slide Up</button>
+      <button id="panelToggleBtn" type="button">Slide Toggle</button>
+    </div>
+
+    <div id="collapsiblePanel" style="display:none; padding:12px; margin-top:10px; background:#fff;">
+      <h3>Genome-AI Panel – System Status</h3>
+      <ul>
+        <li>DNA Sequencer v2.3 – Active</li>
+        <li>AI Variant Detector – Running analysis...</li>
+        <li>Data Node #07 – Load 74%</li>
+        <li>Model training batch #12 – completed</li>
+      </ul>
+      <p>Latest Alert: New genetic pattern detected in sample S-42 (Review recommended).</p>
+    </div>
+  </section>
+
+  <!-- Part3: DOM Manipulation -->
+  <section class="task">
+    <h2>Task 5 – Add & Remove Elements</h2>
+
+    <ul id="jqItemList">
+      <li>Genome Sample A — AI-assisted sequencing</li>
+      <li>Genome Sample B — ML pattern detected</li>
+    </ul>
+
+    <button id="jqPrepend" type="button">Add Item to Top</button>
+    <button id="jqAdd" type="button">Add Item to End</button>
+    <button id="jqRemove" type="button">Remove Last Item</button>
+  </section>
+
+  <section class="task">
+    <h2>Task 6 – Modifying Attributes</h2>
+    <img id="swapImg"
+         src="https://media.licdn.com/dms/image/sync/v2/D4E27AQE56s3CLNCnDQ/articleshare-shrink_800/articleshare-shrink_800/0/1725601876206?e=2147483647&v=beta&t=g9RdcJANjGI52dlgZxrTbYexKVL3SY6DlV2z6yd9QiM"
+         alt="Genome scanner"
+         data-orig="https://media.licdn.com/dms/image/sync/v2/D4E27AQE56s3CLNCnDQ/articleshare-shrink_800/articleshare-shrink_800/0/1725601876206?e=2147483647&v=beta&t=g9RdcJANjGI52dlgZxrTbYexKVL3SY6DlV2z6yd9QiM"
+         data-alt="https://avatars.mds.yandex.net/i?id=3dd21e99a93d6d7aa8f57f315683e3c3_l-5888941-images-thumbs&n=13" />
+    <br/>
+    <button id="changeSrc" type="button">Change Image</button>
+
+    <p>
+      <a id="dynLink" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10856672/" target="_blank">External link</a>
+    </p>
+    <button id="changeHref" type="button">Change Link</button>
+  </section>
+
+  <section class="task">
+    <h2>Task 7 – Form Interaction</h2>
+    <form id="jqForm" novalidate>
+      <input type="text" id="jqName" placeholder="Name" />
+      <input type="email" id="jqEmail" placeholder="Email" />
+    </form>
+    <p>Live name: <span id="liveName"></span></p>
+    <p>Live email: <span id="liveEmail"></span></p>
+  </section>
+
+  <!-- Part4: Animations -->
+  <section class="task">
+    <h2>Task 8–10 – Animations</h2>
+    <div id="animBox" style="width:80px;height:80px;background:#a8e6cf;border-radius:8px;margin:10px auto;position:relative;"></div>
+    <div>
+      <button id="basicAnim" type="button">Basic Animate</button>
+      <button id="seqAnim" type="button">Sequential Animate</button>
+      <button id="combinedAnim" type="button">Combined Animate</button>
+      <button id="animReset" type="button">Reset</button>
+    </div>
+  </section>
+
+  <!-- Part5: Mini Project — Image Gallery -->
+<section class="task" id="miniProjectGallery">
+  <h2>Task 11 – Mini Project: Image Gallery</h2>
+  <p class="gallery-intro">AI + Genomics Gallery — explore the fusion of biology and artificial intelligence.</p>
+  <div class="gallery-wrapper">
+    <div class="gallery-thumbs" role="list" aria-label="Gallery thumbnails">
+      <figure class="thumb-item" role="listitem">
+        <img class="thumb"
+             src="https://ecolife.kz/media/department/genetika.ecolife.webp"
+             data-large="https://ecolife.kz/media/department/genetika.ecolife.webp"
+             alt="Genetics Lab Overview"
+             data-caption="Genetics Lab — precision and sustainability in research." />
+        <figcaption class="caption">Genetics Lab</figcaption>
+      </figure>
+
+      <figure class="thumb-item" role="listitem">
+        <img class="thumb"
+             src="https://img.freepik.com/fotos-premium/plantas-bioquimica-adn-estructura-molecular-bioquimica-ia-generativa_887552-12239.jpg?w=2000"
+             data-large="https://img.freepik.com/fotos-premium/plantas-bioquimica-adn-estructura-molecular-bioquimica-ia-generativa_887552-12239.jpg?w=2000"
+             alt="Molecular Structure Visualization"
+             data-caption="Molecular AI structure — plant DNA and bioinformatics synergy." />
+        <figcaption class="caption">Bio-Molecular AI</figcaption>
+      </figure>
+
+      <figure class="thumb-item" role="listitem">
+        <img class="thumb"
+             src="https://greencoast.org/wp-content/uploads/2023/03/genetic-engineering-pros-and-cons.jpg"
+             data-large="https://greencoast.org/wp-content/uploads/2023/03/genetic-engineering-pros-and-cons.jpg"
+             alt="Genetic Engineering Visualization"
+             data-caption="Genetic Engineering — future of sustainable development." />
+        <figcaption class="caption">Genetic Engineering</figcaption>
+      </figure>
+
+      <figure class="thumb-item" role="listitem">
+        <img class="thumb"
+             src="https://img.odcdn.com.br/wp-content/uploads/2023/12/ia_energia_nuclear-1.jpg"
+             data-large="https://img.odcdn.com.br/wp-content/uploads/2023/12/ia_energia_nuclear-1.jpg"
+             alt="AI Energy Neural Network"
+             data-caption="AI Energy Systems — neural networks and atomic innovation." />
+        <figcaption class="caption">AI & Energy Systems</figcaption>
+      </figure>
+    </div>
+
+    <!-- кнопка Toggle Thumbnails (обязательна для fade in/out) -->
+    <div style="text-align:center; margin-top:12px;">
+      <button id="thumbsToggle" type="button">Toggle Thumbnails</button>
+    </div>
+
+    <!-- Lightbox / Viewer -->
+    <div id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+      <button id="lbClose" class="lb-btn" aria-label="Close viewer">✕</button>
+      <button id="lbPrev" class="lb-btn nav" aria-label="Previous image">◀</button>
+      <button id="lbNext" class="lb-btn nav" aria-label="Next image">▶</button>
+
+      <div class="lb-content">
+        <img id="lbImage" src="" alt="" />
+        <p id="lbCaption" class="lb-caption"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <script src="jquery-script.js"></script>
+</body>
+</html>

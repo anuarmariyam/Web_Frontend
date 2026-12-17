@@ -1,0 +1,176 @@
+/* ========= Base layout ========= */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #e8f8f2; /* мятный фон */
+  color: #224838;
+  text-align: center;
+  margin: 0;
+  padding: 30px;
+}
+
+h1 {
+  color: #267155;
+  margin-bottom: 10px;
+}
+
+.task {
+  background: #d3f5e2;
+  border-radius: 14px;
+  width: 90%;
+  max-width: 1000px;
+  margin: 28px auto;
+  padding: 24px 18px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.task h2 {
+  color: #234836;
+  margin-bottom: 12px;
+}
+
+/* ========= Buttons ========= */
+button {
+  background-color: #a8e6cf;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 18px;
+  color: #224f3b;
+  font-weight: 600;
+  margin: 6px;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+button:hover {
+  background-color: #8ed9bb;
+  transform: translateY(-2px);
+}
+
+/* ========= Task 3 & Task 6 (Image size fix) ========= */
+/* Русский: одинаковый средний размер изображений и аккуратные отступы */
+#fadeImg,
+#swapImg {
+  width: 320px;        /* средний размер */
+  height: auto;
+  display: block;
+  margin: 18px auto;   /* отступ сверху и снизу */
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* ========= Generic inputs ========= */
+input[type="text"], input[type="email"] {
+  padding: 6px 8px;
+  border: 1px solid #9ddbb8;
+  border-radius: 6px;
+  outline: none;
+  margin: 4px;
+}
+input:focus {
+  border-color: #2a6f55;
+  box-shadow: 0 0 4px #a8e6cf;
+}
+
+/* ========= Animations Box ========= */
+#animBox {
+  border: 2px solid #6dc79a;
+  background-color: #a8e6cf;
+  border-radius: 8px;
+  position: relative;
+  margin: 15px auto;
+  transition: box-shadow 0.3s;
+}
+#animBox:hover {
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* ========= Task 11 — Image Gallery ========= */
+/* Все 4 картинки одинакового размера и равные отступы */
+.gallery-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.gallery-thumbs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px; /* одинаковый отступ между картинками */
+  margin-top: 14px;
+}
+.thumb-item {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  transition: transform .2s ease;
+}
+.thumb-item:hover {
+  transform: translateY(-4px);
+}
+.thumb {
+  width: 210px;   /* одинаковая ширина */
+  height: 130px;  /* одинаковая высота */
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+/* Класс для краткого визуального увеличения миниатюры при клике */
+.thumb-press {
+  transform: scale(1.06);
+  transition: transform 0.12s ease;
+  box-shadow: 0 6px 18px rgba(34, 72, 56, 0.12);
+}
+
+
+/* Lightbox overlay */
+#lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+#lightbox[aria-hidden="false"] {
+  display: flex;
+}
+#lbImage {
+  max-width: 85%;
+  max-height: 80vh;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+.lb-btn {
+  position: absolute;
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+.lb-btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+#lbClose {
+  right: 20px;
+  top: 20px;
+}
+#lbPrev {
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+#lbNext {
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.lb-caption {
+  color: #eafaf0;
+  margin-top: 10px;
+}
+
+
+

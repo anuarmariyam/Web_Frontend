@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GenomeX Lab — Contact (Part 1)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>GenomeX Lab — Contact</h1>
+    <p class="subtitle">Connecting researchers worldwide — questions, collaborations and fieldwork requests.</p>
+  </header>
+
+  <main class="container-max">
+    <section class="intro">
+      <h2>Get in touch</h2>
+      <p>
+        If you are a researcher, student, or industry partner interested in collaborative projects,
+        data sharing, or joining our field expeditions and conferences, send us a short message below.
+      </p>
+    </section>
+
+    <section class="form-section">
+      <h3>Simple contact form</h3>
+
+      <!--  Task 1: HTML5 validation attributes applied correctly -->
+      <form action="#" method="post" class="basic-form">
+        <!-- "required" ensures the field cannot be empty -->
+        <!-- "maxlength" limits input length -->
+        <!-- "pattern" checks for specific format (for phone) -->
+        <!-- "type" enforces valid data type (e.g. email must contain '@') -->
+
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" maxlength="50" placeholder="Your full name" required>
+
+        <label for="email">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" pattern="[0-9]{10,15}" placeholder="e.g. 87471234567" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" maxlength="500" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+
+    <section class="related-links">
+      <p>Continue to the next tasks:</p>
+      <a class="link-btn" href="bootstrap_form.html">Part 2 — Bootstrap Form →</a>
+      <a class="link-btn" href="registration_form.html">Part 3 — Registration Form →</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 GenomeX Lab</p>
+  </footer>
+</body>
+</html>
